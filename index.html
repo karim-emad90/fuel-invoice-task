@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body class="d-flex flex-column justify-content-center align-items-center " >
+    <!-- <form action="#">
+        <h3>Fill You Fuel Details</h3>
+        <label for="litres">Litres</label>
+        <input type="number" id="litres">
+
+        <label for="liter-cost">Liter Price</label>
+        <input type="number" id="liter-cost">
+
+        <label for="payment-method">Cash</label>
+        <input type="radio" name="cash" value="Cash" id="payment-method">
+
+        <label for="payment-method">Credit</label>
+        <input type="radio" name="cash" value="Credit" id="payment-method">
+
+        
+    <button onclick="getFuelCost()" type="submit">Fuel Cost</button>
+    <button type="reset">Clear Data</button>
+
+    </form> -->
+
+
+    <form class=" pt-5" style="height: 50%;">
+  <div class="mb-3 d-flex flex-column justify-content-center align-items-center align-items-lg-start">
+    <label for="litres" class="form-label">Enter Liters</label>
+    <input type="number" min="0" class="form-control w-100" id="litres-number" style="width: 20vw;">
+  </div>
+  <div class="mb-3 d-flex flex-column justify-content-center align-items-center align-items-lg-start">
+    <label for="liter-cost" class="form-label">Liter Price</label>
+    <input type="number" min="0" class="form-control w-100" id="liter-cost" style="width: 20vw;">
+  </div>
+
+  
+  <label class="form-label">Payment Method:</label>
+  <div class="d-flex flex-row justify-content-between flex-lg-column">
+<div class="form-check" id="payment">
+  <input class="form-check-input" value="cash" type="radio" name="paymentmethod" id="payment-one">
+  <label class="form-check-label" for="radioDefault1">
+    Cash
+  </label>
+</div>
+<div class="form-check" id="payment">
+  <input class="form-check-input" value="credit" type="radio" name="paymentmethod"  id="radioDefault2" checked>
+  <label class="form-check-label" for="radioDefault2">
+    Credit
+  </label>
+</div>
+  
+  </div>
+  
+  <button type="button" id="invoice-button" class="btn btn-primary mt-3 mb-4 w-100 w-lg-50" onclick="getFuelCost()">Fuel Cost</button>
+</form>
+
+<table class="table w-100 w-lg-50" style="height: 50%;">
+  <thead>
+    <tr>
+        <th colspan="4" style="text-align: center;">Your Fuel Invoice</th>
+        
+    </tr>
+    <tr>
+      <th scope="col">Process</th>
+      <th scope="col">Cost</th>
+     
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th scope="row">Your Litres</th>
+      <td id="litres" class="output">0</td>
+    </tr>
+    <tr>
+      <th scope="row">Price Per Liter</th>
+      <td id="litre-price" class="output">0EGP</td>
+    </tr>
+    <tr>
+      <th scope="row">Preferd Method</th>
+      <td id="choosen-method" class="output">Cash/Credit</td>
+      
+    </tr>
+
+    <tr>
+      <th scope="row">Discount</th>
+      <td id="discount" class="output">0%</td>
+      
+    </tr>
+
+    <tr>
+      <th scope="row">Price After Discount</th>
+      <td id="price-after-discount" class="output">0EGP</td>
+      
+    </tr>
+
+    <tr>
+      <th scope="row">VAT</th>
+      <td id="vat" class="output">0%</td>
+      
+    </tr>
+
+    <tr>
+      <th scope="row">VAT Price</th>
+      <td id="vat-price" class="output">0EGP</td>
+      
+    </tr>
+
+    <tr>
+      <th scope="row" class="finalPrice">Total Final Price</th>
+      <td id="final-price" class="output">0EGP</td>
+      
+    </tr>
+  </tbody>
+</table>
+
+    <!-- <button onclick="chickYourGrade()">Check Grade</button> -->
+    <br><br>
+    <script src="./script.js"></script>
+</body>
+</html>
